@@ -14,7 +14,7 @@ variable "environment" {
 
 }
 # component for which resource u are going to create 
-variable "copmponent" {
+variable "component" {
 
 }
 

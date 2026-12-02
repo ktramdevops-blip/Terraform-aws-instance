@@ -7,7 +7,7 @@ resource "aws_instance" "main" {
     var.ec2_tags,      # not defiene in variables as of now it is optioanl
     local.common_tags, # common_tags inside key values not bind anything
     {
-      Name = "${var.project}-${var.environment}-${var.copmponent}" #roboshop-dev-mongodb
+      Name = "${var.project}-${var.environment}-${var.component}" #roboshop-dev-mongodb
     }
   )
 }
